@@ -24,10 +24,16 @@ const Index: React.FC = () => {
           <main className="w-full flex flex-col items-center">
             <HeroSection />
             <ClientLogos />
-            <FeaturesSection />
+            <div id="features">
+              <FeaturesSection />
+            </div>
             <SpecialFeatures />
-            <Testimonials />
-            <PricingSection />
+            <div id="testimonials">
+              <Testimonials />
+            </div>
+            <div id="pricing">
+              <PricingSection />
+            </div>
             <FAQSection />
             <CTASection />
             <Footer />

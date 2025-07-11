@@ -17,17 +17,17 @@ export const Header: React.FC = () => {
             <img
               src="https://cdn.builder.io/api/v1/image/assets/9de6021644f9415b8e6ba1d1ef4607ce/e4bfb5a3f9037dab7d49b7c2771e5de52593d8aa?placeholderIfAbsent=true"
               className="aspect-[1] object-contain w-10 shrink-0"
-              alt="Webfluin Logo"
+              alt="Nuvetica Logo"
             />
             <div className="text-white">
-              Webfluin
+              Nuvetica
             </div>
           </div>
 
           {/* Desktop Navigation */}
           <nav className="font-normal leading-[1.7] max-md:hidden">
             <div className="flex gap-[38px]">
-              <a href="#home" className="text-white hover:text-gray-300 transition-colors">
+              <a href="#hero" className="text-white hover:text-gray-300 transition-colors">
                 Home
               </a>
               <a href="#features" className="text-white hover:text-gray-300 transition-colors">
@@ -36,8 +36,8 @@ export const Header: React.FC = () => {
               <a href="#pricing" className="text-white hover:text-gray-300 transition-colors">
                 Pricing
               </a>
-              <a href="#about" className="text-white hover:text-gray-300 transition-colors">
-                About Us
+              <a href="#testimonials" className="text-white hover:text-gray-300 transition-colors">
+                Testimonials
               </a>
             </div>
           </nav>
@@ -69,7 +69,7 @@ export const Header: React.FC = () => {
           <div className="md:hidden mt-4 bg-[rgba(33,33,43,0.95)] backdrop-blur-md rounded-lg p-4 border border-white/10">
             <nav className="flex flex-col gap-4 mb-4">
               <a 
-                href="#home" 
+                href="#hero" 
                 className="text-white hover:text-gray-300 transition-colors py-2"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
@@ -90,11 +90,11 @@ export const Header: React.FC = () => {
                 Pricing
               </a>
               <a 
-                href="#about" 
+                href="#testimonials" 
                 className="text-white hover:text-gray-300 transition-colors py-2"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
-                About Us
+                Testimonials
               </a>
             </nav>
             <div className="flex flex-col gap-3 pt-4 border-t border-white/10">
